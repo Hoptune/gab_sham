@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw unpacked arXiv LaTeX tarballs and figure archives (PDFs remain tracked)
+references/sources/
